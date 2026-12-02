@@ -14,9 +14,9 @@ latest_posts:
   enabled: false
 ---
 
-<link rel="stylesheet" href="{{ '/assets/portfolio/portfolio.css' | relative_url }}">
-<script src="{{ '/assets/portfolio/lang.js' | relative_url }}"></script>
-<script src="{{ '/assets/portfolio/demo.js' | relative_url }}" defer></script>
+<link rel="stylesheet" href="{{ '/assets/portfolio/portfolio.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+<script src="{{ '/assets/portfolio/lang.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+<script src="{{ '/assets/portfolio/demo.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
 
 <!-- ============================================================ -->
 <!-- 冒頭: 宇宙・SPring-8・3D を大きく -->
@@ -39,25 +39,6 @@ latest_posts:
       <span class="ja">宇宙ステーションで育てた植物から種子まで、SPring-8 の放射光 X 線 µCT で切らずに撮り、AI で形を測る。<br>八木原 直樹 ｜ 大阪公立大学大学院 情報学研究科 岩村研究室 博士後期課程 1 年</span>
       <span class="en">From plants grown on the International Space Station to seeds: imaged at SPring-8 with synchrotron X-ray micro-CT, without cutting, and measured with AI.<br>Naoki Yagihara | Ph.D. student (1st year), Iwamura Laboratory, Graduate School of Informatics, Osaka Metropolitan University</span>
     </p>
-
-    <div class="pf-hero-grid">
-      <figure class="pf-tile pf-tile-tall">
-        <img src="{{ '/assets/img/hero/space_moss_iss_nasa.jpg' | relative_url }}" alt="An astronaut works on the Space Moss experiment aboard the International Space Station">
-        <figcaption><span class="ja">宇宙でコケを育てる実験（国際宇宙ステーション）</span><span class="en">Growing moss in space (International Space Station)</span><small>Photo: NASA</small></figcaption>
-      </figure>
-      <figure class="pf-tile">
-        <img src="{{ '/assets/img/illust/spring8_ring.svg' | relative_url }}" alt="Illustration of the SPring-8 storage ring and X-ray beamlines">
-        <figcaption><span class="ja">大型放射光施設 SPring-8</span><span class="en">SPring-8 synchrotron</span><small><span class="ja">イラスト</span><span class="en">Illustration</span></small></figcaption>
-      </figure>
-      <figure class="pf-tile">
-        <img src="{{ '/assets/img/hero/beamline_ct_setup.jpg' | relative_url }}" alt="Synchrotron X-ray micro-CT setup at the beamline">
-        <figcaption><span class="ja">放射光 X 線 µCT の撮影装置</span><span class="en">Synchrotron X-ray µCT setup</span><small><span class="ja">写真：共同研究者</span><span class="en">Photo: co-author</span></small></figcaption>
-      </figure>
-      <figure class="pf-tile pf-tile-wide">
-        <img src="{{ '/assets/img/hero/seed_cells_3d.png' | relative_url }}" alt="Illustration: every cell of a seed shown in 3D">
-        <figcaption><span class="ja">種子の細胞を 1 つずつ 3D に</span><span class="en">Every cell of a seed, in 3D</span><small><span class="ja">イラスト（模式図）</span><span class="en">Illustration</span></small></figcaption>
-      </figure>
-    </div>
 
     <ul class="pf-facts">
       <li><b>ISS</b><span class="ja">宇宙で育てた植物の試料を解析</span><span class="en">Analysing plants grown in space</span></li>

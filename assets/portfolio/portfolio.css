@@ -426,14 +426,11 @@ html[data-theme="dark"] body:has(.pf-hero) {
   margin-top: -3rem;
   padding: 2.2rem 0 3.2rem;
   color: #eef3fb;
+  min-height: 460px;
+  /* 冒頭の背景: 許可済みの 1 断面（AtCol380 z572）の実際の µCT 画像。文字のある左側だけ暗くする */
   background:
-    radial-gradient(1.4px 1.4px at 12% 18%, #ffffffcc 50%, transparent 51%),
-    radial-gradient(1.2px 1.2px at 32% 8%, #ffffffaa 50%, transparent 51%),
-    radial-gradient(1.6px 1.6px at 58% 14%, #ffffffbb 50%, transparent 51%),
-    radial-gradient(1.1px 1.1px at 78% 6%, #ffffff99 50%, transparent 51%),
-    radial-gradient(1.3px 1.3px at 90% 22%, #ffffffaa 50%, transparent 51%),
-    linear-gradient(180deg, rgba(11, 23, 48, 0.94) 0%, rgba(14, 33, 60, 0.9) 60%, rgba(19, 48, 74, 0.96) 100%),
-    url("../img/hero/iss_over_earth_nasa.jpg") center 30% / cover no-repeat;
+    linear-gradient(90deg, rgba(6, 12, 18, 0.9) 0%, rgba(6, 12, 18, 0.72) 45%, rgba(6, 12, 18, 0.3) 100%),
+    url("../img/hero/ct_cells_bg.jpg") center / cover no-repeat #1a1f24;
 }
 .pf-hero::after {
   /* 夜空から生成り色へ */
@@ -443,7 +440,7 @@ html[data-theme="dark"] body:has(.pf-hero) {
   right: 0;
   bottom: -1px;
   height: 70px;
-  background: linear-gradient(180deg, rgba(19, 48, 74, 0) 0%, var(--pf-paper) 100%);
+  background: linear-gradient(180deg, rgba(26, 31, 36, 0) 0%, var(--pf-paper) 100%);
   pointer-events: none;
 }
 .pf-hero span {
@@ -497,55 +494,6 @@ html[data-theme="dark"] body:has(.pf-hero) {
   font-size: 0.95rem;
   margin: 0 0 1.4rem;
 }
-.pf-hero-grid {
-  display: grid;
-  grid-template-columns: 1.15fr 1fr 1fr;
-  grid-template-rows: 230px 250px;
-  gap: 0.7rem;
-}
-.pf-tile {
-  position: relative;
-  margin: 0;
-  border-radius: 16px;
-  overflow: hidden;
-  background: #0e2238;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
-}
-.pf-tile img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
-}
-.pf-tile-tall {
-  grid-row: span 2;
-}
-.pf-tile-wide {
-  grid-column: span 2;
-  background: radial-gradient(120% 120% at 70% 40%, #1d4a5c 0%, #0e2238 70%);
-}
-.pf-tile-wide img {
-  object-fit: contain;
-}
-.pf-tile figcaption {
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  padding: 1.6rem 0.9rem 0.6rem;
-  background: linear-gradient(180deg, rgba(5, 12, 26, 0) 0%, rgba(5, 12, 26, 0.85) 100%);
-  color: #ffffff;
-  font-weight: 700;
-  font-size: 0.98rem;
-  line-height: 1.4;
-}
-.pf-tile figcaption small {
-  display: block;
-  font-weight: 400;
-  font-size: 0.7rem;
-  color: #b9c7d8;
-  margin-top: 0.15rem;
-}
 .pf-facts {
   list-style: none;
   padding: 0;
@@ -570,17 +518,6 @@ html[data-theme="dark"] body:has(.pf-hero) {
   letter-spacing: 0.02em;
 }
 @media (max-width: 767px) {
-  .pf-hero-grid {
-    grid-template-columns: 1fr 1fr;
-    grid-template-rows: 220px 150px 190px;
-  }
-  .pf-tile-tall {
-    grid-row: auto;
-    grid-column: span 2;
-  }
-  .pf-tile-wide {
-    grid-column: span 2;
-  }
   .pf-facts {
     grid-template-columns: 1fr;
   }

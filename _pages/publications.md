@@ -9,8 +9,8 @@ nav_order: 1
 
 <!-- _pages/publications.md -->
 
-<link rel="stylesheet" href="{{ '/assets/portfolio/portfolio.css' | relative_url }}">
-<script src="{{ '/assets/portfolio/lang.js' | relative_url }}"></script>
+<link rel="stylesheet" href="{{ '/assets/portfolio/portfolio.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+<script src="{{ '/assets/portfolio/lang.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
 
 <div class="pf-lang">
   <div class="pf-lang-group" role="group" aria-label="Language">
